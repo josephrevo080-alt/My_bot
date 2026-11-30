@@ -2,7 +2,7 @@ import os
 import telebot
 import yt_dlp
 
-BOT_TOKEN = os.environ.get("BOT_TOKEN")
+BOT_TOKEN = os.environ.get("208904514:AAHVw6bPLxWcqOVtPKQ-sLo9lEGUCo2bnA")
 bot = telebot.TeleBot(BOT_TOKEN)
 
 
